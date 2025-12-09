@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Olá, eu sou a **Sabrina Trames**!
 
-<!--
-**SabrinaTrames/SabrinaTrames** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bem-vindo ao meu perfil! Aqui você encontra meus principais estudos e projetos focados exclusivamente em tecnologia e desenvolvimento de software.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+
+* 💻 Desenvolvedora em evolução!
+* 🧠 Interessada em **Inteligência Artificial**, suas arquiteturas e aplicações práticas.
+* 🔧 Experiente em construir **sistemas de gestão** organizados, eficientes e escaláveis.
+  
+---
+
+## 🔧 Tecnologias e Ferramentas
+
+### 💻 Linguagens
+* **HTML, CSS, JS** - criação e edição de sites, frameworks, etc.
+* **C** — estrutura de dados, ponteiros, gerenciamento de memória.
+* **Python** — automação, scripts, sistemas de controle e protótipos.
+
+### 📊 Áreas de interesse
+
+* Inteligência Artificial e aprendizado de máquina.
+* Estruturas de dados e algoritmos.
+* Arquitetura de sistemas.
+* Modelagem estatística.
+
+---
+
+## 📫 Contato
+
+Sinta-se à vontade para explorar meus repositórios e acompanhar meus estudos e projetos! 😊
